@@ -500,8 +500,9 @@ Hello from a board you own.
   var fromHash = location.hash === '#it' ? 'it' : location.hash === '#en' ? 'en' : null;
   var saved = null;
   try { saved = localStorage.getItem('cc-lang'); } catch (e) {}
-  // English is the default for every visitor; Italian only on request (#it or the switch).
-  show(fromHash || saved || 'en', false);
+  // Order: #it or #en in the address, then the visitor's last choice, then the browser's language.
+  var fromBrowser = (navigator.language || '').toLowerCase().indexOf('it') === 0 ? 'it' : 'en';
+  show(fromHash || saved || fromBrowser, false);
   buttons.en.addEventListener('click', function () { show('en', true); });
   buttons.it.addEventListener('click', function () { show('it', true); });
   window.addEventListener('hashchange', function () {
