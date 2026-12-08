@@ -18,7 +18,41 @@ for AI agents.
 | [velxio](https://github.com/Copper-And-Code/velxio) | A fork of [Velxio](https://github.com/davidmonterocrespo24/velxio) that runs the board firmware on emulated chips |
 
 The firmware is built on [omnipython-lvgl](https://github.com/PyDevices/omnipython-lvgl) by
-PyDevices.
+PyDevices, taken from [the Copper-And-Code fork](https://github.com/Copper-And-Code/omnipython-lvgl).
+On the Studio, the MCU boards and the Linux boards it is PyDevices' release 9.6.3 with one fix of
+ours, to be proposed upstream.
+
+## What works with what
+
+Checked on 2026-12-08, in the files named under the table, at the tag of each release (the Linux
+boards have no release: their `main`).
+
+| | Studio | MCU firmware | Linux boards | `CONTRACT` | MicroPython | Binding (omnipython-lvgl) | LVGL |
+|---|---|---|---|---|---|---|---|
+| Studio 0.9.9 | 0.9.9 | offers v0.1.12 | | 1 | v1.29.0 | `2e14f26`, tag `v9.6.3-cac.1` | 9.6.0 |
+| Studio Web 0.9.9 | runs the core of 0.9.9 | offers v0.1.12 | | 1 | v1.29.0 | `2e14f26`, tag `v9.6.3-cac.1` | 9.6 |
+| MCU boards v0.1.12 | | v0.1.12 | | 1 | v1.29.0 | `2e14f26`, tag `v9.6.3-cac.1` | 9.6.0 |
+| Linux boards, `main` | | | no release yet | 1 | v1.29.0 | `2e14f26` (`v9.6.3-cac.1`) | 9.6 |
+
+Sources:
+
+- Studio 0.9.9: the version, `copper_and_code_studio/__init__.py`; the firmware it offers,
+  `RELEASE` in `copper_and_code_studio/device/firmware.py`; MicroPython, the binding and LVGL,
+  `docs/target.md`; the contract, `docs/stack.md` (layer 4), all in
+  [copper-and-code-studio](https://github.com/Copper-And-Code/copper-and-code-studio) at `v0.9.9`.
+- Studio Web 0.9.9: the notes of its
+  [release v0.9.9](https://github.com/Copper-And-Code/copper-and-code-studio-web/releases/tag/v0.9.9)
+  (the core of Studio 0.9.9, unchanged; omnipython-lvgl 9.6.3; Install Firmware offers v0.1.12).
+  MicroPython, the binding and the contract are those of the Studio core it runs.
+- MCU boards v0.1.12: MicroPython and the binding, `MPY_REF` and `OPL_SHA` in `scripts/build.sh`
+  and `scripts/build_esp32.sh`; LVGL, `docs/target.md`; the contract, `CONTRACT` in
+  `python/display_driver.py`, all in
+  [copper-and-code-mcu-boards](https://github.com/Copper-And-Code/copper-and-code-mcu-boards) at
+  `v0.1.12`.
+- Linux boards: MicroPython, the binding and LVGL, `MPY_REF` and `OPL_SHA` in
+  `scripts/build_mp135.sh`; the contract, `CONTRACT` in `python/linux/display_driver.py`, in
+  [copper-and-code-linux-boards](https://github.com/Copper-And-Code/copper-and-code-linux-boards)
+  at `main` (`796b766`). Its only tag, `mp135-v0.1`, predates omnipython-lvgl.
 
 ## This repository
 

@@ -275,7 +275,7 @@ footer strong{color:var(--ink)}
     <figure style="margin:0">
       <div class="board" aria-hidden="true">
         <div class="bezel"><div class="screen">Copper and Code
-<span class="dim">MicroPython + LVGL 9.5
+<span class="dim">MicroPython + LVGL 9.6
 STM32H743  1024x600  58 fps</span>
 
 / $ ls /bin
@@ -322,10 +322,10 @@ Hello from a board you own.
         <a class="btn" href="https://copper-and-code.github.io/copper-and-code-studio/videos/#ha-panel"><span lang="en">Watch the video</span><span lang="it">Guarda il video</span></a>
         <a class="btn" lang="en" href="https://copper-and-code.github.io/copper-and-code-studio/ha-panel/">Read the guide</a><a class="btn" lang="it" href="https://copper-and-code.github.io/copper-and-code-studio/it/ha-panel/">Leggi la guida</a>
       </div>
-      <p class="fine"><a href="https://github.com/Copper-And-Code/copper-and-code-studio/tree/main/examples/ha-panel"><span lang="en">The code</span><span lang="it">Il codice</span></a> · <a href="https://copper-and-code.github.io/copper-and-code-studio/ha-panel-de/" lang="de">Anleitung auf Deutsch</a></p>
+      <p class="fine"><a href="https://github.com/Copper-And-Code/copper-and-code-studio/tree/main/examples/480x480/ha-panel"><span lang="en">The code</span><span lang="it">Il codice</span></a> · <a href="https://copper-and-code.github.io/copper-and-code-studio/ha-panel-de/" lang="de">Anleitung auf Deutsch</a></p>
       <div class="ha-status">
         <h3><span lang="en">A working prototype, on one board</span><span lang="it">Un prototipo funzionante, su una scheda</span></h3>
-        <p><span lang="en">41 automated tests against aioesphomeapi, the library Home Assistant uses. On 30 November and 1 December 2026, on the author's board with Home Assistant 2026.11.3: 9 lights, 9 plugs, 5 rooms, the weather and a meter; a WiFi outage and a restart of Home Assistant, both reconnected by themselves; then encrypted. Not tried yet: days and weeks on the wall.</span><span lang="it">41 test automatici contro aioesphomeapi, la libreria che usa Home Assistant. Il 30 novembre e il 1° dicembre 2026, sulla scheda dell'autore con Home Assistant 2026.11.3: 9 luci, 9 prese, 5 stanze, il meteo e un contatore; un'interruzione del WiFi e un riavvio di Home Assistant, entrambi ricollegati da soli; poi con la cifratura. Non ancora provato: giorni e settimane appeso al muro.</span> <a lang="en" href="https://copper-and-code.github.io/copper-and-code-studio/ha-panel/#what-is-verified">What is verified</a><a lang="it" href="https://copper-and-code.github.io/copper-and-code-studio/it/ha-panel/#cosa-e-verificato">Cosa è verificato</a></p>
+        <p><span lang="en">44 automated tests against aioesphomeapi, the library Home Assistant uses. On 30 November and 1 December 2026, on the author's board with Home Assistant 2026.11.3: 9 lights, 9 plugs, 5 rooms, the weather and a meter; a WiFi outage and a restart of Home Assistant, both reconnected by themselves; then encrypted. Not tried yet: days and weeks on the wall.</span><span lang="it">44 test automatici contro aioesphomeapi, la libreria che usa Home Assistant. Il 30 novembre e il 1° dicembre 2026, sulla scheda dell'autore con Home Assistant 2026.11.3: 9 luci, 9 prese, 5 stanze, il meteo e un contatore; un'interruzione del WiFi e un riavvio di Home Assistant, entrambi ricollegati da soli; poi con la cifratura. Non ancora provato: giorni e settimane appeso al muro.</span> <a lang="en" href="https://copper-and-code.github.io/copper-and-code-studio/ha-panel/#what-is-verified">What is verified</a><a lang="it" href="https://copper-and-code.github.io/copper-and-code-studio/it/ha-panel/#cosa-e-verificato">Cosa è verificato</a></p>
       </div>
       <p class="fine"><span lang="en">A personal project, not affiliated with ESPHome, Nabu Casa or Home Assistant.</span><span lang="it">Un progetto personale, non affiliato a ESPHome, Nabu Casa o Home Assistant.</span></p>
     </div>
@@ -372,7 +372,7 @@ Hello from a board you own.
       <li class="layer done">
         <div class="cu"><span>1</span></div>
         <div><h3><span lang="en">MicroPython + LVGL on the boards</span><span lang="it">MicroPython + LVGL sulle schede</span></h3>
-        <p><span lang="en">Firmware for ESP32-S3, RP2350, STM32 and Linux boards, built on omnipython-lvgl by PyDevices with no fork. Fixes are proposed upstream.</span><span lang="it">Firmware per schede ESP32-S3, RP2350, STM32 e Linux, costruito su omnipython-lvgl di PyDevices senza fork. Le correzioni vengono proposte a monte.</span></p></div>
+        <p><span lang="en">Firmware for ESP32-S3, RP2350, STM32 and Linux boards, built on omnipython-lvgl by PyDevices, taken from our fork of it. On every board it is release 9.6.3 with one fix of ours, to be proposed upstream.</span><span lang="it">Firmware per schede ESP32-S3, RP2350, STM32 e Linux, costruito su omnipython-lvgl di PyDevices, preso dal nostro fork. Su tutte le schede è la release 9.6.3 con una nostra correzione, da proporre a monte.</span></p></div>
         <span class="chip"><span lang="en">In place</span><span lang="it">A posto</span></span>
       </li>
     </ol>
@@ -389,12 +389,12 @@ Hello from a board you own.
     <div class="engine">
       <div class="core">
         <h3><span lang="en">The same MicroPython, the same LVGL</span><span lang="it">Lo stesso MicroPython, lo stesso LVGL</span></h3>
-        <p><span lang="en">Compiled from the same sources for every target, not emulated. An upstream fix reaches all four at once.</span><span lang="it">Compilati dagli stessi sorgenti per ogni destinazione, non emulati. Una correzione a monte arriva a tutte e quattro insieme.</span></p>
+        <p><span lang="en">Compiled, not emulated, from the same sources: the simulator, the desktop programs, the web pages, the MCU boards and the Linux boards build the same commit of the binding, with LVGL 9.6.</span><span lang="it">Compilati, non emulati, dagli stessi sorgenti: simulatore, programmi per PC, pagine web, schede MCU e schede Linux compilano lo stesso commit del binding, con LVGL 9.6.</span></p>
       </div>
       <div class="targets">
         <div class="target"><div><h3><span lang="en">The board</span><span lang="it">La scheda</span></h3><p><span lang="en">Your app uploaded as bytecode, with touch, SD card and sound.</span><span lang="it">La tua app caricata come bytecode, con touch, scheda SD e audio.</span></p></div></div>
         <div class="target"><div><h3><span lang="en">The simulator</span><span lang="it">Il simulatore</span></h3><p><span lang="en">Inside the IDE, at the resolution of the board.</span><span lang="it">Dentro l'IDE, alla risoluzione della scheda.</span></p></div></div>
-        <div class="target"><div><h3><span lang="en">A desktop program</span><span lang="it">Un programma per PC</span></h3><p><span lang="en">A single-file executable for Linux or Windows.</span><span lang="it">Un eseguibile a file unico per Linux o Windows.</span></p></div></div>
+        <div class="target"><div><h3><span lang="en">A desktop program</span><span lang="it">Un programma per PC</span></h3><p><span lang="en">A single-file executable for Linux or Windows; on Windows not yet tried on a real machine.</span><span lang="it">Un eseguibile a file unico per Linux o Windows; su Windows non ancora provato su una macchina vera.</span></p></div></div>
         <div class="target"><div><h3><span lang="en">A web page</span><span lang="it">Una pagina web</span></h3><p><span lang="en">WebAssembly: send a link and people play your game.</span><span lang="it">WebAssembly: mandi un link e gli altri giocano al tuo gioco.</span></p></div></div>
       </div>
     </div>
@@ -507,7 +507,7 @@ Hello from a board you own.
         <p><span lang="en">An agent designs, renders, simulates and uploads through the same IDE a person uses.</span><span lang="it">Un agente progetta, disegna, simula e carica attraverso lo stesso IDE che usa una persona.</span> <a href="https://github.com/Copper-And-Code/copper-and-code-studio/blob/main/docs/mcp.md"><span lang="en">Read the MCP guide</span><span lang="it">Leggi la guida MCP</span></a></p></div>
       <div class="fact"><span class="n">256</span><h3><span lang="en">widgets on 5 pages, from one prompt</span><span lang="it">widget su 5 pagine, da un prompt</span></h3>
         <p><span lang="en">An industrial monitor built by an agent, with its limits written down.</span><span lang="it">Un monitor industriale costruito da un agente, con i suoi limiti messi per iscritto.</span> <a href="https://github.com/Copper-And-Code/copper-and-code-studio/blob/main/docs/case-study-eim-01.md"><span lang="en">Read the case study</span><span lang="it">Leggi il caso di studio</span></a></p></div>
-      <div class="fact"><span class="n">41</span><h3><span lang="en">tests of a protocol, then a real Home Assistant</span><span lang="it">test di un protocollo, poi un Home Assistant vero</span></h3>
+      <div class="fact"><span class="n">44</span><h3><span lang="en">tests of a protocol, then a real Home Assistant</span><span lang="it">test di un protocollo, poi un Home Assistant vero</span></h3>
         <p><span lang="en">An agent wrote the ESPHome native API and its encryption in MicroPython; tests check it against the library Home Assistant uses, then it ran on a board with a WiFi outage and a restart.</span><span lang="it">Un agente ha scritto la native API di ESPHome e la sua cifratura in MicroPython; i test la verificano contro la libreria che usa Home Assistant, poi ha girato su una scheda con un'interruzione del WiFi e un riavvio.</span> <a lang="en" href="https://copper-and-code.github.io/copper-and-code-studio/ha-panel/#what-is-verified">Read what is verified</a><a lang="it" href="https://copper-and-code.github.io/copper-and-code-studio/it/ha-panel/#cosa-e-verificato">Leggi cosa è verificato</a></p></div>
       <div class="fact"><span class="n">7</span><h3><span lang="en">layers, from registers to agent</span><span lang="it">strati, dai registri all'agente</span></h3>
         <p><span lang="en">From the display controller to the tool an agent calls, and where to start reading.</span><span lang="it">Dal controller del display allo strumento che un agente chiama, e da dove iniziare a leggere.</span> <a href="https://github.com/Copper-And-Code/copper-and-code-studio/blob/main/docs/stack.md"><span lang="en">Read the stack</span><span lang="it">Leggi lo stack</span></a></p></div>
@@ -524,7 +524,7 @@ Hello from a board you own.
         <h3><span lang="en">What is not there yet</span><span lang="it">Cosa non c'è ancora</span></h3>
         <ul>
           <li><span lang="en">Many automated tests, little use by people so far. The <a href="https://github.com/Copper-And-Code/copper-and-code-studio/blob/main/docs/status.md">status page</a> says it area by area.</span><span lang="it">Molti test automatici, poco uso da parte di persone finora. La <a href="https://github.com/Copper-And-Code/copper-and-code-studio/blob/main/docs/status.md">pagina di stato</a> lo dice area per area.</span></li>
-          <li><span lang="en">Studio runs on Linux and Windows x86-64 only; on Windows little has been tried.</span><span lang="it">Studio gira solo su Linux e Windows x86-64; su Windows è stato provato poco.</span></li>
+          <li><span lang="en">Studio runs on Linux and Windows x86-64 only. The Windows package is published; the last one a person started on a real Windows is that of 0.6.1, and the one of 0.9.9 has not been started there yet.</span><span lang="it">Studio gira solo su Linux e Windows x86-64. Il pacchetto per Windows è pubblicato; l'ultimo avviato da una persona su un Windows vero è quello della 0.6.1, quello della 0.9.9 non ancora.</span></li>
           <li><span lang="en">The IDE in the browser is experimental; boards connect only from Chrome and Edge.</span><span lang="it">L'IDE nel browser è sperimentale; le schede si collegano solo da Chrome e Edge.</span></li>
           <li><span lang="en">Linux support is tested on two boards, both STM32MP1. Its network prompt has no password and listens only on the USB link.</span><span lang="it">Il supporto Linux è provato su due schede, entrambe STM32MP1. Il suo prompt di rete non ha password e ascolta solo sul collegamento USB.</span></li>
           <li><span lang="en">The Home Assistant panel runs on one board and has run for half an hour, not for weeks.</span><span lang="it">Il pannello Home Assistant gira su una scheda e ha girato per mezz'ora, non per settimane.</span></li>
