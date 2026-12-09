@@ -77,7 +77,11 @@ this licence.
 
 ## About
 
-Copper and Code is a personal project by Nunzio Raciti. It is not affiliated with or endorsed by
-MicroPython, LVGL, PyDevices, Velxio or the makers of the boards.
+Copper and Code is a personal project by Nunzio Raciti. The author works at STMicroelectronics;
+the project is not part of that work, and ST does not sponsor or endorse it. Opinions are the
+author's own.
+
+It is not affiliated with or endorsed by MicroPython, LVGL, PyDevices, Velxio or the makers of
+the boards and chips, ST included.
 
 Contact: copper.e.code@gmail.com
