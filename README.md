@@ -20,18 +20,20 @@ for AI agents.
 The firmware is built on [omnipython-lvgl](https://github.com/PyDevices/omnipython-lvgl) by
 PyDevices, taken from [the Copper-And-Code fork](https://github.com/Copper-And-Code/omnipython-lvgl).
 On the Studio, the MCU boards and the Linux boards it is PyDevices' release 9.6.3 with one fix of
-ours, to be proposed upstream.
+ours, proposed upstream on 2026-12-11
+([pull request #58](https://github.com/PyDevices/omnipython-lvgl/pull/58)).
 
 ## What works with what
 
 Checked on 2026-12-08, in the files named under the table, at the tag of each release (the Linux
-boards have no release: their `main`).
+boards have no release: their `main`); the row of v0.1.13 on 2026-12-11.
 
 | | Studio | MCU firmware | Linux boards | `CONTRACT` | MicroPython | Binding (omnipython-lvgl) | LVGL |
 |---|---|---|---|---|---|---|---|
 | Studio 0.9.9 | 0.9.9 | offers v0.1.12 | | 1 | v1.29.0 | `2e14f26`, tag `v9.6.3-cac.1` | 9.6.0 |
 | Studio Web 0.9.9 | runs the core of 0.9.9 | offers v0.1.12 | | 1 | v1.29.0 | `2e14f26`, tag `v9.6.3-cac.1` | 9.6 |
 | MCU boards v0.1.12 | | v0.1.12 | | 1 | v1.29.0 | `2e14f26`, tag `v9.6.3-cac.1` | 9.6.0 |
+| MCU boards v0.1.13, the latest; the Studio does not offer it yet | | v0.1.13 | | 1 | v1.29.0 | `2e14f26`, tag `v9.6.3-cac.1` | 9.6.0 |
 | Linux boards, `main` | | | no release yet | 1 | v1.29.0 | `2e14f26` (`v9.6.3-cac.1`) | 9.6 |
 
 Sources:
@@ -49,6 +51,7 @@ Sources:
   `python/display_driver.py`, all in
   [copper-and-code-mcu-boards](https://github.com/Copper-And-Code/copper-and-code-mcu-boards) at
   `v0.1.12`.
+- MCU boards v0.1.13: the same files, at `v0.1.13`.
 - Linux boards: MicroPython, the binding and LVGL, `MPY_REF` and `OPL_SHA` in
   `scripts/build_mp135.sh`; the contract, `CONTRACT` in `python/linux/display_driver.py`, in
   [copper-and-code-linux-boards](https://github.com/Copper-And-Code/copper-and-code-linux-boards)
