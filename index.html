@@ -349,7 +349,7 @@ Hello from a board you own.
         <div class="cu"><span>5</span></div>
         <div><h3><span lang="en">Native apps (.mpx)</span><span lang="it">App native (.mpx)</span></h3>
         <p><span lang="en">C programs that MicroPython starts from the SD card. They take the whole machine; a reset brings Python back.</span><span lang="it">Programmi C che MicroPython avvia dalla scheda SD. Prendono tutta la macchina; un reset riporta a Python.</span></p></div>
-        <span class="chip"><span lang="en">Partly: one board</span><span lang="it">In parte: una scheda</span></span>
+        <span class="chip"><span lang="en">Experimental, not public yet</span><span lang="it">Sperimentale, non ancora pubblico</span></span>
       </li>
       <li class="layer done">
         <div class="cu"><span>4</span></div>
@@ -451,24 +451,17 @@ Hello from a board you own.
     <div class="slot-copy">
       <h2><span lang="en">Native apps: when you need all the speed the chip has</span><span lang="it">App native: quando serve tutta la velocità del chip</span></h2>
       <p class="lede"><span lang="en">Some programs need every cycle the chip has. An .mpx file is a C program that MicroPython loads from the SD card or the QSPI flash and starts, the way a home computer started a cartridge.</span><span lang="it">Certi programmi hanno bisogno di ogni ciclo del chip. Un file .mpx è un programma C che MicroPython carica dalla scheda SD o dalla flash QSPI e avvia, come un home computer avviava una cartuccia.</span></p>
-      <p class="status"><span lang="en">In development. Today it runs on one board, the STM32H743 Core V1.3, and is not in a release yet.</span><span lang="it">In sviluppo. Oggi gira su una sola scheda, la STM32H743 Core V1.3, e non è ancora in una release.</span></p>
+      <p class="status"><span lang="en">Experimental, and not public yet. Today it runs on one board, the STM32H743 Core V1.3, and it is in no release. Its source will be published in a later step: until then, read this section as a preview.</span><span lang="it">Sperimentale, e non ancora pubblico. Oggi gira su una sola scheda, la STM32H743 Core V1.3, e non è in nessuna release. I sorgenti saranno pubblicati in un secondo tempo: fino ad allora, leggi questa sezione come un'anteprima.</span></p>
+    </div>
+    <div class="mem">
+      <h3><span lang="en">The idea</span><span lang="it">L'idea</span></h3>
       <ul>
         <li><span lang="en">The app gets the display, the audio and the touch screen.</span><span lang="it">L'app ha display, audio e touch screen.</span></li>
         <li><span lang="en">The file system is read-only for apps, so a faulty one cannot damage your files.</span><span lang="it">Il file system è in sola lettura per le app: una difettosa non può rovinare i tuoi file.</span></li>
         <li><span lang="en">A reset always brings you back to the Python prompt.</span><span lang="it">Un reset riporta sempre al prompt di Python.</span></li>
-        <li><span lang="en">The first one: a C64 emulator running in real time. You supply the ROMs; none ship with the project.</span><span lang="it">La prima: un emulatore C64 in tempo reale. Le ROM le metti tu; il progetto non ne distribuisce.</span></li>
+        <li><span lang="en">The first app is a C64 emulator. You supply the ROMs; none ship with the project.</span><span lang="it">La prima app è un emulatore C64. Le ROM le metti tu; il progetto non ne distribuisce.</span></li>
         <li><span lang="en">After that, only programs under licences that let everyone copy them.</span><span lang="it">Dopo, solo programmi con licenze che permettono a chiunque di copiarli.</span></li>
       </ul>
-    </div>
-    <div class="mem">
-      <h3><span lang="en">What an app gets on the Core V1.3</span><span lang="it">Cosa riceve un'app sulla Core V1.3</span></h3>
-      <div class="row"><span>ITCM</span><div class="bar"><b style="width:16.1%"></b></div><span>44 KiB</span></div>
-      <div class="row"><span>DTCM</span><div class="bar"><b style="width:27.7%"></b></div><span>128 KiB</span></div>
-      <div class="row"><span>D2 SRAM</span><div class="bar"><b style="width:36.5%"></b></div><span>288 KiB</span></div>
-      <div class="row"><span>AXI SRAM</span><div class="bar"><b style="width:42.7%"></b></div><span>512 KiB</span></div>
-      <div class="row"><span>SDRAM</span><div class="bar"><b style="width:85.6%"></b></div><span>26 MiB</span></div>
-      <div class="row limit"><span><span lang="en">Package</span><span lang="it">Pacchetto</span></span><div class="bar"><b style="width:57.8%"></b></div><span><span lang="en">max 2 MiB</span><span lang="it">max 2 MiB</span></span></div>
-      <p class="fine"><span lang="en">Bars on a logarithmic scale, from 10 KiB to 100 MiB. The dashed bar is the largest .mpx file the loader accepts.</span><span lang="it">Barre in scala logaritmica, da 10 KiB a 100 MiB. La barra tratteggiata è il file .mpx più grande che il loader accetta.</span></p>
     </div>
   </div>
 </section>
@@ -528,7 +521,7 @@ Hello from a board you own.
           <li><span lang="en">The IDE in the browser is experimental; boards connect only from Chrome and Edge.</span><span lang="it">L'IDE nel browser è sperimentale; le schede si collegano solo da Chrome e Edge.</span></li>
           <li><span lang="en">Linux support is tested on two boards, both STM32MP1. Its network prompt has no password and listens only on the USB link.</span><span lang="it">Il supporto Linux è provato su due schede, entrambe STM32MP1. Il suo prompt di rete non ha password e ascolta solo sul collegamento USB.</span></li>
           <li><span lang="en">The Home Assistant panel runs on one board and has run for half an hour, not for weeks.</span><span lang="it">Il pannello Home Assistant gira su una scheda e ha girato per mezz'ora, non per settimane.</span></li>
-          <li><span lang="en">Native apps run on one board. The desk set is not started.</span><span lang="it">Le app native girano su una scheda. La dotazione non è iniziata.</span></li>
+          <li><span lang="en">Native apps are experimental: they run on one board and their source is not public yet. The desk set is not started.</span><span lang="it">Le app native sono sperimentali: girano su una scheda e i sorgenti non sono ancora pubblici. La dotazione non è iniziata.</span></li>
         </ul>
       </div>
       <div>
