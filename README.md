@@ -25,7 +25,7 @@ On the Studio, the MCU boards and the Linux boards it is PyDevices' release 9.6.
 ours, which PyDevices merged on 2026-12-14
 ([pull request #58](https://github.com/PyDevices/omnipython-lvgl/pull/58)), with a second one that
 the MCU boards apply as a patch ([#60](https://github.com/PyDevices/omnipython-lvgl/pull/60)). Both
-are in PyDevices' pre-release v9.6.4.dev1, not yet in a release: the boards stay on the fork until
+are in PyDevices' pre-releases v9.6.4.dev1 and dev2, not yet in a release: the boards stay on the fork until
 one has them (`docs/decisions.md` of copper-and-code-mcu-boards).
 
 ## What works with what
