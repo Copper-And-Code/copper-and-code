@@ -33,3 +33,10 @@ Decisions about this repository (the landing page), newest last, with the reason
 - **The table takes the Studio 0.9.11 and the MCU boards v0.1.15**, read at their tags
   (`v0.9.11`, `1d01eed`; `v0.1.15`, `f0a4883`): the same binding, MicroPython, LVGL and contract.
   The Studio Web row stays 0.9.10, the version published; the Linux boards row is not read again.
+
+## 2026-12-15: the Windows package of 0.9.11
+
+- **The page names the package of 0.9.11 as the one not started on a real Windows.** It is the
+  package of the Studio's release 0.9.11, built from a clean clone of the tag; the last package a
+  person started on a real Windows is still that of 0.6.1, as the entry of 2026-12-08 says (the
+  Studio's `docs/status.md` says so in both of its Windows rows since the same day).
