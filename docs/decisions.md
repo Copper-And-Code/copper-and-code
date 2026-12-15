@@ -21,3 +21,15 @@ Decisions about this repository (the landing page), newest last, with the reason
 - **The Linux boards are on LVGL 9.6.** Their pull request #2, merged on 2026-12-08, moved
   `scripts/build_mp135.sh` to `OPL_SHA=2e14f26` (`v9.6.3-cac.1`), the commit of the Studio and the
   MCU boards: the page and the table say so, read at `main` (`796b766`).
+
+## 2026-12-15: the fix of the fork is merged upstream
+
+- **"Proposed upstream" becomes "merged upstream".** PyDevices merged the fix of the fork
+  ([#58](https://github.com/PyDevices/omnipython-lvgl/pull/58)) on 2026-12-14, and with it the
+  patch of LVGL's TLSF pools that the MCU boards apply
+  ([#60](https://github.com/PyDevices/omnipython-lvgl/pull/60)). Both are in the pre-releases
+  v9.6.4.dev1 and dev2, in no release yet: the page says so, and the boards stay on the fork
+  (`docs/decisions.md` of copper-and-code-mcu-boards, 2026-12-15).
+- **The table takes the Studio 0.9.11 and the MCU boards v0.1.15**, read at their tags
+  (`v0.9.11`, `1d01eed`; `v0.1.15`, `f0a4883`): the same binding, MicroPython, LVGL and contract.
+  The Studio Web row stays 0.9.10, the version published; the Linux boards row is not read again.
