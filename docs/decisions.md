@@ -40,3 +40,13 @@ Decisions about this repository (the landing page), newest last, with the reason
   package of the Studio's release 0.9.11, built from a clean clone of the tag; the last package a
   person started on a real Windows is still that of 0.6.1, as the entry of 2026-12-08 says (the
   Studio's `docs/status.md` says so in both of its Windows rows since the same day).
+
+## 2026-12-15: the Studio Web row is 0.9.11
+
+- **The entry above kept the Studio Web row at 0.9.10 as "the version published": that was no
+  longer so.** The Studio Web has the tag `v0.9.11` (`8ec945c`, 2026-12-14), with its `upstream`
+  submodule at the Studio's `v0.9.11` (`1d01eed`), and its `docs/status.md` records the site as
+  deployed by the push of that tag the same day, with the published worker answering `v0.9.11`.
+  The row now says 0.9.11 and the firmware v0.1.15, as the Studio's row.
+- **Not checked for this entry:** the site as it is online. It shows no version on its page, so
+  the row rests on the tag and on the Studio Web's own record of the deploy.

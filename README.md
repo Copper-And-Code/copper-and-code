@@ -31,19 +31,19 @@ one has them (`docs/decisions.md` of copper-and-code-mcu-boards).
 ## What works with what
 
 The current releases, checked in the files named under the table, at the tag of each release (the
-Linux boards have no release: their `main`): on 2026-12-12, and the Studio and the MCU boards again
-on 2026-12-15.
+Linux boards have no release: their `main`): on 2026-12-12, and the Studio, the Studio Web and the
+MCU boards again on 2026-12-15.
 
 | | Studio | MCU firmware | Linux boards | `CONTRACT` | MicroPython | Binding (omnipython-lvgl) | LVGL |
 |---|---|---|---|---|---|---|---|
 | Studio 0.9.11 | 0.9.11 | offers v0.1.15 | | 1 | v1.29.0 | `2e14f26`, tag `v9.6.3-cac.1` | 9.6.0 |
-| Studio Web 0.9.10 | runs the core of 0.9.10 | offers v0.1.14 | | 1 | v1.29.0 | `2e14f26`, tag `v9.6.3-cac.1` | 9.6.0 |
+| Studio Web 0.9.11 | runs the core of 0.9.11 | offers v0.1.15 | | 1 | v1.29.0 | `2e14f26`, tag `v9.6.3-cac.1` | 9.6.0 |
 | MCU boards v0.1.15 | | v0.1.15 | | 1 | v1.29.0 | `2e14f26`, tag `v9.6.3-cac.1` | 9.6.0 |
 | Linux boards, `main` | | | no release yet | 1 | v1.29.0 | `2e14f26` (`v9.6.3-cac.1`) | 9.6 |
 
-Earlier releases: the Studio 0.9.10 offered the firmware v0.1.14, the Studio 0.9.9 v0.1.12; the
-firmware v0.1.12, v0.1.13 and v0.1.14 are on the same binding, MicroPython, LVGL and contract as
-v0.1.15, which is built from the sources of v0.1.14. The Studio Web published is still 0.9.10.
+Earlier releases: the Studio and the Studio Web 0.9.10 offered the firmware v0.1.14, the Studio
+0.9.9 v0.1.12; the firmware v0.1.12, v0.1.13 and v0.1.14 are on the same binding, MicroPython, LVGL
+and contract as v0.1.15, which is built from the sources of v0.1.14.
 
 Sources:
 
@@ -52,9 +52,10 @@ Sources:
   `docs/target.md`; the contract, `docs/stack.md` (layer 4), all in
   [copper-and-code-studio](https://github.com/Copper-And-Code/copper-and-code-studio) at
   `v0.9.11`.
-- Studio Web 0.9.10: its `upstream` submodule at the tag `v0.9.10` is the Studio at `v0.9.10`
-  (`96069ad`), in
+- Studio Web 0.9.11: its `upstream` submodule at the tag `v0.9.11` is the Studio at `v0.9.11`
+  (`1d01eed`), in
   [copper-and-code-studio-web](https://github.com/Copper-And-Code/copper-and-code-studio-web).
+  Its `docs/status.md` records the site as deployed from that tag on 2026-12-14.
   The firmware it offers, MicroPython, the binding, LVGL and the contract are those of the Studio
   core it runs.
 - MCU boards v0.1.15: MicroPython and the binding, `MPY_REF` and `OPL_SHA` in `scripts/build.sh`
