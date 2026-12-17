@@ -184,6 +184,20 @@ td small{display:block;font-weight:400;color:var(--ink-soft);font-size:.86rem}
 .lic dt{color:var(--ink-soft)}
 .lic dd{margin:0;font-weight:700;white-space:nowrap}
 
+/* why it exists: the usual route is a dashed rule, this project's is solid copper */
+.why{padding-top:1rem}
+.why-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}
+.why-card{display:flex;flex-direction:column;gap:1.15rem;border:2px solid var(--ink);border-radius:10px;padding:1.5rem;background:#F7FAF8}
+.why-card h3{font-size:1.9rem}
+.why-card .label{font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:.3rem}
+.usual{padding-bottom:1.15rem;border-bottom:2px dashed var(--rule);color:var(--ink-soft);font-size:1rem}
+.here .label{color:var(--copper)}
+.here ul{list-style:none;margin:0;padding:0;display:grid;gap:.7rem;font-size:1rem}
+.here li{padding-left:.9rem;border-left:6px solid var(--copper-fill)}
+.why-card .cta{margin-top:auto;padding-top:.2rem}
+.why-card .btn{padding:.55rem .95rem;font-size:.95rem}
+.nb{white-space:nowrap}
+
 /* footer */
 footer{padding:3rem 0 3.5rem;font-size:.95rem;color:var(--ink-soft)}
 footer .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:2.5rem}
@@ -226,6 +240,7 @@ footer strong{color:var(--ink)}
   .ha-gallery{max-width:30rem}
   section{padding:3.25rem 0}
   .hero .wrap,.slot .wrap,.two,.emu,footer .wrap{grid-template-columns:minmax(0,1fr);gap:2.25rem}
+  .why-grid{grid-template-columns:minmax(0,1fr)}
   .targets{grid-template-columns:repeat(2,minmax(0,1fr))}
   .desk{grid-template-columns:repeat(2,minmax(0,1fr))}
   .facts{grid-template-columns:minmax(0,1fr)}
@@ -250,6 +265,7 @@ footer strong{color:var(--ink)}
   <a class="mark" href="#top">Copper <b>and</b> Code</a>
   <!-- Logo: replace the text mark above with your logo file when the page is on GitHub Pages. -->
   <nav aria-label="Sections">
+    <a href="#why"><span lang="en">Why</span><span lang="it">Perché</span></a>
     <a href="#home-assistant">Home Assistant</a>
     <a href="#layers"><span lang="en">Six layers</span><span lang="it">Sei strati</span></a>
     <a href="#boards"><span lang="en">Boards</span><span lang="it">Schede</span></a>
@@ -295,6 +311,57 @@ Hello from a board you own.
       <figcaption class="caption"><span lang="en">Illustration of the shell on the display. The frame rate is the one measured on the STM32H743 boards with a 1024x600 panel.</span><span lang="it">Illustrazione della shell sul display. Il frame rate è quello misurato sulle schede STM32H743 con pannello 1024x600.</span></figcaption>
       <!-- Replace this illustration with a real photo or GIF of a board when the page is on GitHub Pages. -->
     </figure>
+  </div>
+</section>
+
+<section id="why" class="why">
+  <div class="wrap">
+    <div class="head">
+      <h2><span lang="en">Why it exists: two obstacles out of the way</span><span lang="it">Perché esiste: due ostacoli in meno</span></h2>
+      <p class="lede"><span lang="en">Between an idea and a board with its screen on there are usually two obstacles. Copper and Code is made to take them out of the way; where something is still needed, it is written here.</span><span lang="it">Tra un'idea e una scheda con lo schermo acceso ci sono di solito due ostacoli. Copper and Code è fatto per toglierli di mezzo; dove serve ancora qualcosa, c'è scritto.</span></p>
+    </div>
+    <div class="why-grid">
+      <article class="why-card">
+        <h3><span lang="en">No toolchain to install</span><span lang="it">Nessuna toolchain da installare</span></h3>
+        <div class="usual">
+          <p class="label"><span lang="en">Usually</span><span lang="it">Di solito</span></p>
+          <p><span lang="en">To put anything on an embedded screen you start by installing a cross-compiler, an SDK and a flashing tool. After that, every change is build, flash, look.</span><span lang="it">Per far comparire qualcosa su uno schermo embedded si comincia installando un compilatore incrociato, un SDK e un programma per scrivere la scheda. Poi ogni modifica è compila, scrivi, guarda.</span></p>
+        </div>
+        <div class="here">
+          <p class="label"><span lang="en">Here</span><span lang="it">Qui</span></p>
+          <ul>
+            <li><span lang="en"><strong>Studio.</strong> Download it and start it, with no Python and no compiler to install: on Linux it is one file, and the MicroPython compiler is inside. Or open it in the browser, where it is experimental.</span><span lang="it"><strong>Studio.</strong> Lo scarichi e lo avvii, senza installare né Python né un compilatore: su Linux è un file solo, e il compilatore di MicroPython è dentro. Oppure lo apri nel browser, dove è sperimentale.</span></li>
+            <li><span lang="en"><strong>The firmware.</strong> Already built, in the releases, for the six boards with a microcontroller. Studio has a menu entry that writes it to the board, Install Firmware: it has not been tried on a real board yet.</span><span lang="it"><strong>Il firmware.</strong> Già compilato, nelle release, per le sei schede con microcontrollore. Studio ha una voce di menu che lo scrive sulla scheda, Install Firmware: non è ancora stata provata su una scheda vera.</span></li>
+            <li><span lang="en"><strong>Your app.</strong> It goes to the board as bytecode, and a menu entry turns it into a desktop program or a web page.</span><span lang="it"><strong>La tua app.</strong> Va sulla scheda come bytecode, e una voce di menu la fa diventare un programma per PC o una pagina web.</span></li>
+          </ul>
+        </div>
+        <p class="fine"><span lang="en"><strong>Where something is still needed.</strong> The STM32 boards are written with <span class="nb">dfu-util</span>, a program of your system. On a Linux older than Ubuntu 24.04 or Debian 13 Studio is installed from its sources, and that takes a compiler. The latest Windows package has not been started on a real Windows yet. Native apps, experimental, are C programs: those are compiled.</span><span lang="it"><strong>Dove serve ancora qualcosa.</strong> Le schede STM32 si scrivono con <span class="nb">dfu-util</span>, un programma del tuo sistema. Su un Linux più vecchio di Ubuntu 24.04 o Debian 13 Studio si installa dai sorgenti, e lì un compilatore serve. L'ultimo pacchetto per Windows non è ancora stato avviato su un Windows vero. Le app native, sperimentali, sono programmi in C: quelle si compilano.</span></p>
+        <div class="cta">
+          <a class="btn primary" lang="en" href="https://copper-and-code.github.io/copper-and-code-studio/getting-started/">Getting started</a><a class="btn primary" lang="it" href="https://copper-and-code.github.io/copper-and-code-studio/it/getting-started/">Per iniziare</a>
+          <a class="btn" href="https://copper-and-code.github.io/copper-and-code-studio-web/"><span lang="en">The IDE in your browser</span><span lang="it">L'IDE nel browser</span></a>
+        </div>
+      </article>
+      <article class="why-card">
+        <h3><span lang="en">You describe an interface, you do not compile it</span><span lang="it">Un'interfaccia si descrive, non si compila</span></h3>
+        <div class="usual">
+          <p class="label"><span lang="en">Usually</span><span lang="it">Di solito</span></p>
+          <p><span lang="en">A graphical interface on a microcontroller means C, coordinates written by hand, fonts and pictures converted with separate tools, and often an editor you pay for.</span><span lang="it">Un'interfaccia grafica su un microcontrollore vuol dire C, coordinate scritte a mano, font e immagini da convertire con strumenti a parte, e spesso un editor a pagamento.</span></p>
+        </div>
+        <div class="here">
+          <p class="label"><span lang="en">Here</span><span lang="it">Qui</span></p>
+          <ul>
+            <li><span lang="en"><strong>Draw it.</strong> Drag the widgets onto a page shown as LVGL draws it, at the resolution of the board, and write the handlers in Python.</span><span lang="it"><strong>La disegni.</strong> Trascini i widget su una pagina che vedi come la disegna LVGL, alla risoluzione della scheda, e scrivi i gestori in Python.</span></li>
+            <li><span lang="en"><strong>Or describe it.</strong> Through the MCP server of Studio an AI agent draws the pages, looks at them as LVGL renders them and tries them in the simulator. In a recorded session, one sentence became a weather station in 24 calls. The agent also has the tools to upload to a board: they have not been tried on hardware yet.</span><span lang="it"><strong>Oppure la descrivi.</strong> Attraverso il server MCP di Studio un agente AI disegna le pagine, le guarda come le disegna LVGL e le prova nel simulatore. In una sessione registrata, una frase è diventata una stazione meteo in 24 chiamate. L'agente ha anche gli strumenti per caricare sulla scheda: non sono ancora stati provati su hardware.</span></li>
+            <li><span lang="en"><strong>Try it at once.</strong> Press F5 and it runs in the simulator, with touch and sound. The IDE converts fonts and pictures by itself.</span><span lang="it"><strong>La provi subito.</strong> Premi F5 e gira nel simulatore, con touch e suono. Font e immagini li converte l'IDE.</span></li>
+          </ul>
+        </div>
+        <p class="fine"><span lang="en"><strong>What it costs.</strong> The software, nothing: Studio is GPL-3.0-or-later, the code it generates for your project is MIT, so your product does not become GPL, and there is no licence per seat or per device. The board of the Home Assistant example, an ESP32-S3 with a 480x480 touch screen, costs about 30 euros (December 2026). The AI agent, if you use one, is yours: Studio does not include it.</span><span lang="it"><strong>Quanto costa.</strong> Il software niente: Studio è GPL-3.0-or-later, il codice che genera per il tuo progetto è MIT, quindi il tuo prodotto non diventa GPL, e non ci sono licenze per postazione o per dispositivo. La scheda dell'esempio di Home Assistant, un ESP32-S3 con touch screen 480x480, costa circa 30 euro (dicembre 2026). L'agente AI, se ne usi uno, è il tuo: Studio non lo include.</span></p>
+        <div class="cta">
+          <a class="btn primary" lang="en" href="https://copper-and-code.github.io/copper-and-code-studio/manual/#2-your-first-project-in-five-minutes">Your first project in five minutes</a><a class="btn primary" lang="it" href="https://copper-and-code.github.io/copper-and-code-studio/it/manual/#2-il-primo-progetto-in-cinque-minuti">Il primo progetto in cinque minuti</a>
+          <a class="btn" href="https://copper-and-code.github.io/copper-and-code-studio/mcp-demo/"><span lang="en">From a prompt to an app</span><span lang="it">Da una frase a un'app (in inglese)</span></a>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
 

@@ -7,6 +7,20 @@ for AI agents.
 **Site: <https://copper-and-code.github.io/copper-and-code/>** (English and Italian; add `#it` or
 `#en` to the address to choose).
 
+## Why it exists
+
+Between an idea and a board with its screen on there are usually two obstacles. The page says in
+full how the project takes them out of the way, and what is still needed:
+[Why it exists](https://copper-and-code.github.io/copper-and-code/#why).
+
+- **No toolchain to install.** The Studio starts from one package, with no Python and no compiler
+  to install, or opens in the browser (experimental). The firmware of the six boards with a
+  microcontroller is already built, in the releases. An app goes to the board as bytecode.
+- **You describe an interface, you do not compile it.** Draw it in the Studio and write the
+  handlers in Python, or describe it to an AI agent, which works through the MCP server of the
+  Studio; press F5 and it runs in the simulator. The software costs nothing: the Studio is
+  GPL-3.0-or-later and the code it generates for your project is MIT.
+
 ## The projects
 
 | Repository | What it is |
