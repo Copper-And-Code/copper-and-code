@@ -50,3 +50,29 @@ Decisions about this repository (the landing page), newest last, with the reason
   The row now says 0.9.11 and the firmware v0.1.15, as the Studio's row.
 - **Not checked for this entry:** the site as it is online. It shows no version on its page, so
   the row rests on the tag and on the Studio Web's own record of the deploy.
+
+## 2026-12-17: the section "Why it exists"
+
+- **A section on the problems the project solves, right after the hero.** The owner asked for it
+  to be in view. Reason: the page said what the project is (a retrocomputer, six layers, one
+  engine) and not why someone would need it. It changes the decision of 2026-12-01, which put
+  the Home Assistant panel right after the hero: the panel is now the second section, and the
+  link "New" of the hero still jumps to it.
+- **Two obstacles only.** "No toolchain to install", and "You describe an interface, you do not
+  compile it": the second title is the owner's, who had the MCP server in mind. Sharing, agents
+  and Home Assistant keep their own sections.
+- **Each card says what is usual, what is here, and what is still needed or what it costs.**
+  "Usually" describes the common route in general words: no product is named and no price of
+  another tool is given, because the page could not give a source for them.
+- **The claims are those of the Studio's documents**, read at its `main` (`aeb5f29`, release
+  0.9.11): `docs/getting-started.md` (the packages need neither Python nor a compiler; older
+  Linux from the sources, with a compiler), `docs/manual.md` (the MicroPython compiler is in the
+  package; the single-file executable; F5), `docs/boards.md` (esptool comes with the IDE,
+  dfu-util does not), `docs/mcp.md` and `docs/mcp-demo.md` (a weather station from one sentence,
+  in 24 calls), `LICENSING.md`. The six boards are the firmware files of the release `v0.1.15` of
+  the MCU boards.
+- **Two reserves are written in the cards**, as `docs/status.md` of the Studio has them: Install
+  Firmware has not been tried on a board (the owner asked for this one to be written), and the
+  board tools of the MCP server have not been tried on hardware.
+- **"About 30 euros (December 2026)"** for the ESP32-S3 board with the 480x480 touch screen is
+  the owner's figure, given on 2026-12-17. It has no source in a repository.
