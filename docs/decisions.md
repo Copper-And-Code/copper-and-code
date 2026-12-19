@@ -76,3 +76,43 @@ Decisions about this repository (the landing page), newest last, with the reason
   board tools of the MCP server have not been tried on hardware.
 - **"About 30 euros (December 2026)"** for the ESP32-S3 board with the 480x480 touch screen is
   the owner's figure, given on 2026-12-17. It has no source in a repository.
+
+## 2026-12-19: the videos, and the facts of the releases of that day
+
+- **The two videos are shown under the two cards of "Why it exists".** The owner asked for the
+  YouTube channel and its first two videos to be on the page. They sit there because they are the
+  proof of that section: the short one has "without fighting the toolchain" in its title, the long
+  one starts with the chapter "Why". The short one comes first: it asks for less time.
+- **Covers as pictures in the page, links to YouTube, no embedded player.** The page loads nothing
+  from other sites, and a player would. The four covers (two videos, two languages) are the
+  owner's files, reduced to 640x360 WebP: about 52 KB in all, 70 KB as text in the page. A line
+  above them says that nothing comes from YouTube until a link is followed.
+- **Each language links its own video**, with its own cover and length; the channel is in the
+  footer and the two playlists under the covers. The videos were public on 2026-12-19: the pages
+  of the four videos answer, and the two playlists list them.
+- **The covers are kept out of the CC BY 4.0 licence of the page**, in the footer and in the
+  README. They carry the logo, and the owner has not decided its licence: leaving them out can be
+  undone, a licence given cannot. It is the owner's to confirm.
+- **A date on each video, and one sentence in the README: a video says what was true on its day.**
+  The long video says 51 tools in the MCP server; the page says 57, as the Studio 0.9.12 does.
+- **Seven boards, 57 tools.** The firmware `v0.1.16` has seven images: it adds the
+  JC1060P470C-I-W-Y (ESP32-P4, 7" 1024x600, 60.8 fps in the README of the MCU boards). The table
+  has its row, with "not in a release of Studio yet": the Studio 0.9.12 has no profile for it and
+  offers `v0.1.15`; its `main` has both. The RP2350 row says 57.8 fps, as measured on `v0.1.16`.
+- **Install Firmware: what its code did, and what its window did not.** The Studio's
+  `docs/status.md` says that the code, without its window, downloaded `v0.1.16` and wrote it on a
+  JC1060P470C-I-W-Y, and that the window is not tried on any board. The card says both.
+- **The Windows sentence names no latest version any more**: "none of the later ones has been
+  started there yet". It was corrected at each release (0.9.9, 0.9.11). The Studio's status lists
+  as started by a person only the packages of 0.6.0 and 0.6.1; it has no sentence on the package
+  of 0.9.12, which its first lines say is published.
+- **Boards without LVGL: one sentence in the layer of the Studio**, for the desktop only and with
+  the one board it was tried on, a Raspberry Pi Pico. The Studio Web has them on its `main`, not on
+  its site, so the page does not say it of the browser.
+- **The binding is named as the owner's rule of 2026-12-15 asks**: "Built on omnipython-lvgl" with
+  its link, and "contributor: #6, #58, #60" with theirs. #58 and #60 are in PyDevices'
+  pre-releases v9.6.4.dev1 to dev3, checked against their merge commits; the last final release is
+  v9.6.3.
+- **Not done:** the enclosures are still only in the README; the hero keeps its illustration and
+  its "New" link to the Home Assistant panel; the menu has no entry for the videos, which have
+  the address `#videos`.
