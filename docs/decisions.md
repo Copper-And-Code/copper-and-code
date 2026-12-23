@@ -116,3 +116,13 @@ Decisions about this repository (the landing page), newest last, with the reason
 - **Not done:** the enclosures are still only in the README; the hero keeps its illustration and
   its "New" link to the Home Assistant panel; the menu has no entry for the videos, which have
   the address `#videos`.
+
+## 2026-12-23: the table takes the MCU boards v0.1.17
+
+- **The MCU boards row is v0.1.17**, read at its tag (`39d3060`): the same binding, MicroPython with
+  the same backported fix, LVGL and contract as v0.1.16. It corrects the display driver: a Ctrl-C
+  that could be lost, and on the ESP32 boards a screen that could stop.
+- **The other rows were read again the same day** and have not changed: the Studio and the Studio
+  Web 0.9.12, which offer the firmware v0.1.15, and the Linux boards' `main` (`43ceac9`).
+- **The page does not change.** Its frame rates are still those in the README of the MCU boards, and
+  "Firmware since v0.1.16; not in a release of Studio yet" is still true of the JC1060P470C-I-W-Y.
