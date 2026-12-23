@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Copper and Code</title>
-<meta name="description" content="A modern retrocomputer, completely open source: MicroPython and LVGL on low-cost touch-screen boards, a visual GUI builder with a simulator, and an MCP server for AI agents. Open source.">
+<meta name="description" content="A visual GUI builder and firmware for low-cost touch boards, written by directing AI agents, with every claim checked on real hardware. MicroPython and LVGL.">
 <meta property="og:title" content="Copper and Code">
-<meta property="og:description" content="MicroPython and LVGL on low-cost touch-screen boards, a visual GUI builder, a simulator and an MCP server for AI agents.">
+<meta property="og:description" content="A visual GUI builder and firmware for low-cost touch boards, written by directing AI agents, with every claim checked on real hardware. MicroPython and LVGL, a simulator and an MCP server. Open source.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://copper-and-code.github.io/copper-and-code/">
 <meta property="og:image" content="https://copper-and-code.github.io/copper-and-code/social-card.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Copper and Code: a modern retrocomputer, completely open source. A board shows a shell on its screen.">
+<meta property="og:image:alt" content="Copper and Code: a modern retrocomputer, open source. A board shows a shell on its screen.">
 <meta name="twitter:card" content="summary_large_image">
 <style>
 /* Layout idea: one loud object (the board with its amber screen) on quiet patina paper;
@@ -49,6 +49,7 @@ h1{font-size:clamp(2.9rem,7vw,5rem);line-height:.92;letter-spacing:-.01em}
 h2{font-size:clamp(2.1rem,4.4vw,3rem);line-height:1}
 h3{font-size:1.65rem;line-height:1.05}
 p{margin:0}
+.sub{max-width:38rem;font-size:1.15rem;line-height:1.4;font-weight:700;margin-top:-.4rem}
 .lede{max-width:38rem;color:var(--ink-soft)}
 section{padding:4.5rem 0}
 .head{display:grid;gap:.9rem;margin-bottom:2.25rem}
@@ -268,6 +269,7 @@ footer strong{color:var(--ink)}
   .top nav{display:none}
 }
 @media (max-width:520px){
+  .sub{font-size:1.0625rem}
   .layer{grid-template-columns:3.4rem minmax(0,1fr);gap:.9rem;padding-right:1rem}
   .layer .chip{grid-column:2;justify-self:start}
   .cu{font-size:1.8rem}
@@ -304,7 +306,8 @@ footer strong{color:var(--ink)}
   <div class="wrap">
     <div class="hero-copy">
       <a class="news" href="#home-assistant"><span lang="en">New: a wall panel for Home Assistant &rarr;</span><span lang="it">Novità: un pannello a muro per Home Assistant &rarr;</span></a>
-      <h1><span lang="en">A modern retrocomputer, completely open source!</span><span lang="it">Un retrocomputer moderno, completamente open source!</span></h1>
+      <h1><span lang="en">A modern retrocomputer, open source!</span><span lang="it">Un retrocomputer moderno, open source!</span></h1>
+      <p class="sub"><span lang="en">A visual GUI builder and firmware for low-cost touch boards, written by directing AI agents, with every claim checked on real hardware.</span><span lang="it">Un GUI builder visuale e il firmware per schede touch economiche, scritti dirigendo agenti AI, con ogni affermazione verificata sull'hardware vero.</span></p>
       <p class="lede"><span lang="en">Power on a low-cost board with a touch screen and you get a prompt. Draw the interface on your PC, write the handlers in Python, send the app to the board. MicroPython and LVGL, open source from the display registers up.</span><span lang="it">Accendi una scheda economica con touch screen e trovi un prompt. Disegni l'interfaccia sul PC, scrivi i gestori in Python, mandi l'app sulla scheda. MicroPython e LVGL, open source dai registri del display in su.</span></p>
       <div class="cta">
         <a class="btn primary" href="https://copper-and-code.github.io/copper-and-code-studio/demos/"><span lang="en">Play the demos in your browser</span><span lang="it">Prova le demo nel browser</span></a>
@@ -642,6 +645,7 @@ Hello from a board you own.
           <div><dt><span lang="en">Font of the shell</span><span lang="it">Font della shell</span></dt><dd>SIL OFL 1.1</dd></div>
         </dl>
         <p class="fine" style="margin-top:.9rem"><span lang="en">Your products do not become GPL: what the IDE writes into your project is MIT.</span><span lang="it">I tuoi prodotti non diventano GPL: quello che l'IDE scrive nel tuo progetto è MIT.</span></p>
+        <p class="fine" style="margin-top:.6rem"><span lang="en">The code we publish is open source: MIT, GPL-3.0-or-later or AGPL-3.0, as above. The firmware images also carry third-party parts under their own terms, and two of them are not open source in the usual sense: ST's USB device library in the STM32 images (licence SLA0044, only on ST devices) and Espressif's radio libraries in the ESP32-S3 image (Apache-2.0, but binaries without source). <a href="https://github.com/Copper-And-Code/copper-and-code-mcu-boards#license">The full list is in the boards' repository</a>.</span><span lang="it">Il codice che pubblichiamo è open source: MIT, GPL-3.0-or-later o AGPL-3.0, come sopra. Le immagini del firmware contengono anche parti di terzi con le loro condizioni, e due non sono open source nel senso comune: la libreria USB device di ST nelle immagini STM32 (licenza SLA0044, solo su dispositivi ST) e le librerie radio di Espressif nell'immagine ESP32-S3 (Apache-2.0, ma binari senza sorgenti). <a href="https://github.com/Copper-And-Code/copper-and-code-mcu-boards#license">L'elenco completo è nel repository delle schede</a>.</span></p>
       </div>
     </div>
   </div>

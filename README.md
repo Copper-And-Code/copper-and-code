@@ -1,6 +1,8 @@
 # Copper and Code
 
-The landing page of Copper and Code: a modern retrocomputer, completely open source. MicroPython
+A visual GUI builder and firmware for low-cost touch boards, written by directing AI agents, with every claim checked on real hardware.
+
+The landing page of Copper and Code: a modern retrocomputer, open source. MicroPython
 and LVGL on low-cost touch-screen boards, a visual GUI builder with a simulator, and an MCP server
 for AI agents.
 

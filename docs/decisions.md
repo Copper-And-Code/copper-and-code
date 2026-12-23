@@ -126,3 +126,57 @@ Decisions about this repository (the landing page), newest last, with the reason
   Web 0.9.12, which offer the firmware v0.1.15, and the Linux boards' `main` (`43ceac9`).
 - **The page does not change.** Its frame rates are still those in the README of the MCU boards, and
   "Firmware since v0.1.16; not in a release of Studio yet" is still true of the JC1060P470C-I-W-Y.
+
+## 2026-12-23: "open source", not "completely open source"
+
+- **The headline, the description of the page, the text of the social card and the first line of
+  the README say "open source", without "completely".** The owner asked for it: the firmware
+  images of the releases hold parts of others that are not open source in the usual sense. The
+  lede keeps "open source from the display registers up", as the owner asked.
+- **One sentence under the licences, in "For evaluators", says which parts.** Read on 2026-12-23
+  in copper-and-code-mcu-boards at `main` (`b3bb697`): the "License" section of its README, the
+  folder `licenses/` and `scripts/licenses.py`.
+  - In the four STM32 images: STMicroelectronics' USB device library (MicroPython's
+    `ports/stm32/usbdev`), under the MCD-ST Liberty SW License Agreement V2 (SLA0044). Its clause 4
+    lets it run only on devices made by or for ST; its clause 5 keeps it out of open-source terms.
+  - In the image of the ESP32-4848S040 (ESP32-S3): Espressif's Wi-Fi, PHY and Bluetooth libraries.
+    That README gives their licence, Apache-2.0. That they come as binaries without source is in
+    Espressif's own repositories: `esp32-wifi-lib` ("binary libraries ... provided under ... the
+    Apache License 2.0", "Object" form), `esp-phy-lib` and `esp32-bt-lib` ("precompiled
+    libraries"). The image of the ESP32-P4 board links no radio library: its Wi-Fi runs on the
+    ESP32-C6 of the board (`scripts/licenses.py`).
+  - Every other part that README lists is under MIT, BSD, Apache-2.0, Zlib, ISC or the SIL OFL.
+- **"The code we publish is open source: MIT, GPL-3.0-or-later or AGPL-3.0"**, and not "MIT or
+  GPL-3.0". The licences of the repositories, read the same day: MIT for the MCU boards, the Linux
+  boards, the code of the enclosures and the texts and photos of stm32h7-boards-docs;
+  GPL-3.0-or-later for the Studio and the Studio Web, with MIT for the code they generate; AGPL-3.0
+  for the fork of Velxio. A few patches follow the licence of the file they change (Apache-2.0 for
+  esp-nimble, GPL-2.0 for one of the Linux kernel). "We publish", because the source of the native
+  apps is not public yet, as the page says. The models of the enclosures and this page are not
+  code: CC BY 4.0.
+- **The social card is made again, as in pull request #7**: Chromium (Playwright) with a window of
+  1200x630, the page in English, the hero without the navigation, the language buttons, the news
+  link, the buttons, the fine print and the caption. The same steps on the page before the change
+  give the old card, pixel for pixel. One step more: the headline is three lines and not four, so
+  the hero is shorter than the card and the title of the next section showed at the bottom. What
+  follows the hero is left out, and the hero takes the height under the top bar with its content
+  centred. The PNG has only the chunks IHDR, IDAT and IEND: no metadata.
+- **Searched in the repository**: "completely", "completamente", "fully open", "100% open", and
+  also "entirely", "interamente", "del tutto", "totalmente". After the change none is in the page
+  or in the README; "entirely" stays in the two texts of the SIL Open Font License.
+- **One sentence says what the project is, the same everywhere.** It is the owner's: "A visual GUI
+  builder and firmware for low-cost touch boards, written by directing AI agents, with every claim
+  checked on real hardware." / "Un GUI builder visuale e il firmware per schede touch economiche,
+  scritti dirigendo agenti AI, con ogni affermazione verificata sull'hardware vero." It is the
+  first line of the README, the start of the description and of `og:description`, and a subtitle
+  under the headline, above the lede, in both languages. It is not in the social card: the owner
+  asked that the image keep only the headline, so the card is made with the subtitle left out.
+- **The description is that sentence and "MicroPython and LVGL."**, 157 characters: the owner asked
+  for about 160, and "Open source." did not fit with it. `og:description` has more room and keeps
+  "MicroPython and LVGL, a simulator and an MCP server. Open source." (201 characters).
+- **The subtitle on a phone.** At 400 px of width the hero is about 110 px longer: the last of the
+  three buttons ends 789 px from the top in English and 813 px in Italian, where it ended at 678
+  and 701. Under 520 px the subtitle has the size of the text, so that the Italian takes four
+  lines and not five.
+- **Not done:** the README of the MCU boards does not say that Espressif's libraries are binaries:
+  that is another repository.
