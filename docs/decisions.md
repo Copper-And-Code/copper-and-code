@@ -274,3 +274,20 @@ Decisions about this repository (the landing page), newest last, with the reason
 - **"Raspberry Pi Pico W" is written in full**, as the name of the board the firmware runs on. The
   notice at the foot of the page already says that the project is not affiliated with the makers
   of the boards and chips.
+
+## 2026-12-31: the Studio 0.10.1 and the firmware v0.1.20 are on 9.6.4
+
+- **The page no longer says that 9.6.4 is in no release of ours.** Both releases came out in the
+  evening of 2026-12-31, the firmware v0.1.20 (`2d30b65`) and then the Studio 0.10.1 (`e11c211`), and
+  both build `4e54885` (`OPL_SHA` in `scripts/build.sh`; `runtime/build.sh`).
+- **The page names the two that are still on our fork of 9.6.3**, since "the same commit" is not
+  true of them: the Studio Web 0.10.0, whose `upstream` submodule is the Studio 0.10.0 (`5b65e41`),
+  and the firmware v0.1.18, which Install Firmware downloads (`RELEASE` in `device/firmware.py` at
+  `v0.10.1`). Who installs a board from the Studio has a simulator on 9.6.4 and a board on 9.6.3.
+- **The table is on the Studio 0.10.1 and the MCU boards v0.1.20**, read at their tags. The kits of
+  0.10.1 are those of 0.10.0 (the notes of the release).
+- **Windows: the last package a person started on a real Windows is that of 0.9.10**, on 2026-12-14
+  (`README.md` and `docs/status.md` of the Studio at `v0.10.1`), not that of 0.6.1, as the page said.
+  The package of 0.10.1 has far fewer files and has not been started there yet.
+- **To change when they come out:** the Studio Web on 0.10.1, and an Install Firmware that gives
+  v0.1.20.
