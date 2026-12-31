@@ -53,63 +53,106 @@ its day: the numbers of the page and of the repositories are the current ones.
 Built on [omnipython-lvgl](https://github.com/PyDevices/omnipython-lvgl) (contributor:
 [#6](https://github.com/PyDevices/omnipython-lvgl/pull/6),
 [#58](https://github.com/PyDevices/omnipython-lvgl/pull/58),
-[#60](https://github.com/PyDevices/omnipython-lvgl/pull/60)), taken from
-[the Copper-And-Code fork](https://github.com/Copper-And-Code/omnipython-lvgl).
-On the Studio, the MCU boards and the Linux boards it is PyDevices' release 9.6.3 with one fix of
-ours, which PyDevices merged on 2026-12-14
-([pull request #58](https://github.com/PyDevices/omnipython-lvgl/pull/58)), with a second one that
-the MCU boards apply as a patch ([#60](https://github.com/PyDevices/omnipython-lvgl/pull/60),
-merged the same day). Both are in PyDevices' pre-releases v9.6.4.dev1, dev2 and dev3, not yet in a
-final release: the boards stay on the fork until one has them (`docs/decisions.md` of
-copper-and-code-mcu-boards).
+[#60](https://github.com/PyDevices/omnipython-lvgl/pull/60)).
+On their `main` the Studio, the MCU boards and the Linux boards build PyDevices' release
+[v9.6.4](https://github.com/PyDevices/omnipython-lvgl/releases/tag/v9.6.4) of 2026-12-28
+(`4e54885`), from PyDevices' repository and unchanged: it has both fixes of ours that the fork
+was kept for ([#58](https://github.com/PyDevices/omnipython-lvgl/pull/58) and
+[#60](https://github.com/PyDevices/omnipython-lvgl/pull/60), merged on 2026-12-14). No release of
+ours has it yet. The releases so far, up to the Studio 0.10.0 and the firmware v0.1.19, were built
+before it, on PyDevices' release 9.6.3 taken from
+[the Copper-And-Code fork](https://github.com/Copper-And-Code/omnipython-lvgl) (`2e14f26`), which
+adds the first fix; the MCU boards apply the second as a patch.
 
 ## What works with what
 
-The current releases, checked on 2026-12-23 in the files named under the table, at the tag of each
+The current releases, checked on 2026-12-31 in the files named under the table, at the tag of each
 release (the Linux boards have no release: their `main`).
 
 | | Studio | MCU firmware | Linux boards | `CONTRACT` | MicroPython | Binding (omnipython-lvgl) | LVGL |
 |---|---|---|---|---|---|---|---|
-| Studio 0.9.12 | 0.9.12 | offers v0.1.15 | | 1 | v1.29.0 | `2e14f26`, tag `v9.6.3-cac.1` | 9.6.0 |
-| Studio Web 0.9.12 | runs the core of 0.9.12 | offers v0.1.15 | | 1 | v1.29.0 | `2e14f26`, tag `v9.6.3-cac.1` | 9.6.0 |
-| MCU boards v0.1.17 | | v0.1.17 | | 1 | v1.29.0, with one fix of MicroPython's backported | `2e14f26`, tag `v9.6.3-cac.1` | 9.6.0 |
-| Linux boards, `main` | | | no release yet | 1 | v1.29.0 | `2e14f26` (`v9.6.3-cac.1`) | 9.6 |
+| Studio 0.10.0 | 0.10.0 | Install Firmware: v0.1.18; kits: v0.1.15 (ESP32-4848S040), v0.1.16 (JC1060P470C-I-W-Y) | | 1 | v1.29.0 | `2e14f26`, tag `v9.6.3-cac.1` | 9.6.0 |
+| Studio Web 0.10.0 | runs the core of 0.10.0 | Install Firmware: v0.1.18; it has no kits | | 1 | v1.29.0 | `2e14f26`, tag `v9.6.3-cac.1` | 9.6.0 |
+| MCU boards v0.1.19 | | v0.1.19 | | 1 | v1.29.0, with one fix of MicroPython's backported | `2e14f26`, tag `v9.6.3-cac.1` | 9.6.0 |
+| Linux boards, `main` | | | no release yet | 1 | v1.29.0 | `4e54885`, PyDevices' `v9.6.4` | 9.6 |
 
-The Studio 0.9.12 offers the firmware v0.1.15: it has no profile for the board that v0.1.16 added,
-the JC1060P470C-I-W-Y. On the Studio's `main` the profile is there and Install Firmware gives
-v0.1.16, in no release yet. The firmware v0.1.17 came out after both, on 2026-12-23, with two
-corrections of the display driver; for now it is only on
-[its release page](https://github.com/Copper-And-Code/copper-and-code-mcu-boards/releases/tag/v0.1.17).
+The Studio 0.10.0 gives a board its firmware in two ways, and not the same one. Install Firmware,
+in the desktop Studio and in the Studio Web, downloads v0.1.18. The kits, which are files of the
+desktop Studio's release, did not move with it: the kit of the ESP32-4848S040 keeps the v0.1.15 it
+had, and the new kit of the JC1060P470C-I-W-Y has v0.1.16, the release that added that board; the
+Studio has its profile since 0.10.0. The two draft kits, of the STM32H7_CORE and of the
+RP2350-Touch-LCD-4, keep v0.1.15 too. The Studio Web has no kits.
 
-Earlier releases: the Studio and the Studio Web 0.9.11 offered the firmware v0.1.15 too, the
-Studio and the Studio Web 0.9.10 v0.1.14, the Studio 0.9.9 v0.1.12; the firmware from v0.1.12
-to v0.1.16 is on the same binding, MicroPython tag, LVGL and contract as v0.1.17, up to v0.1.15
+The firmware v0.1.19 came out the day after the Studio 0.10.0, on 2026-12-24, with one more
+image, V13LINK (experimental: the STM32H7_CORE V1.3 with WiFi and Bluetooth through a Raspberry
+Pi Pico W); the code of its other images is that of v0.1.18. For now it is only on
+[its release page](https://github.com/Copper-And-Code/copper-and-code-mcu-boards/releases/tag/v0.1.19).
+
+On `main`, after these releases, the binding is PyDevices' release v9.6.4 (`4e54885`), with the
+same LVGL: on the MCU boards since 2026-12-29
+([#29](https://github.com/Copper-And-Code/copper-and-code-mcu-boards/pull/29)), on the Studio
+([#38](https://github.com/Copper-And-Code/copper-and-code-studio/pull/38)) and on the Linux boards
+([#6](https://github.com/Copper-And-Code/copper-and-code-linux-boards/pull/6)) since 2026-12-31.
+What was tried with it, as those three pull requests say:
+
+- **MCU boards:** the eight images build. On five boards, the STM32H7_CORE V1.3 and V1.0, the
+  RP2350-Touch-LCD-4, the ESP32-4848S040 and the JC1060P470C-I-W-Y: LVGL after 19 soft resets in a
+  row, Ctrl-C 60 of 60 in three situations, 15 minutes with 0 errors, speed as before, LVGL out
+  of memory, and colours, touch and an LVGL button by hand
+  ([log](https://github.com/Copper-And-Code/copper-and-code-mcu-boards/blob/main/docs/log/opl-9.6.4-2026-12-29.md)).
+  Not tried: the DEV190806042 and the FK743M5-XIH6.
+- **Studio:** on a PC, with runtimes built from clean clones: 2055 tests, with the browser ones in
+  Chromium and the Windows runtime under Wine; the self-test, 127 of 127; 78 pages of the examples
+  drawn by the old and the new runtime, the same pixels. Not tried on a real Windows or on a board.
+- **Linux boards:** built with the SDK and for a PC, where the smoke test, the host tests and the
+  Ctrl-C test pass with a stand-in for the screen. Not tried on the boards yet.
+
+The firmware releases already had both our fixes, through the fork and the patch. Of the other
+corrections of 9.6.4 the Studio's changelog names one that a board has only with a firmware built
+on 9.6.4, which the releases up to v0.1.19 are not: `set_style_transition(None)` and
+`set_transition(None)` remove the transition.
+
+Earlier releases: the Studio and the Studio Web 0.9.12 and 0.9.11 offered the firmware v0.1.15,
+the Studio and the Studio Web 0.9.10 v0.1.14, the Studio 0.9.9 v0.1.12; the firmware from v0.1.12
+to v0.1.18 is on the same binding, MicroPython tag, LVGL and contract as v0.1.19, up to v0.1.15
 without the backported fix.
 
 Sources:
 
-- Studio 0.9.12: the version, `copper_and_code_studio/__init__.py`; the firmware it offers,
-  `RELEASE` in `copper_and_code_studio/device/firmware.py`; MicroPython, the binding and LVGL,
-  `docs/target.md`; the contract, `docs/stack.md` (layer 4), all in
+- Studio 0.10.0: the version, `copper_and_code_studio/__init__.py`; the firmware of Install
+  Firmware, `RELEASE` in `copper_and_code_studio/device/firmware.py`, where the profile of the
+  JC1060P470C-I-W-Y is too; the firmware of each kit, `firmware` in `tools/kits/<kit>.json` and
+  the table of the files in the notes of the release, which marks the two drafts; MicroPython, the
+  binding and LVGL, `docs/target.md`; the contract, `docs/stack.md` (layer 4), all in
   [copper-and-code-studio](https://github.com/Copper-And-Code/copper-and-code-studio) at
-  `v0.9.12` (`ac5480f`). What its `main` has, the `Unreleased` part of its `CHANGELOG.md`.
-- Studio Web 0.9.12: its `upstream` submodule at the tag `v0.9.12` is the Studio at `v0.9.12`
-  (`ac5480f`), in
+  `v0.10.0` (`5b65e41`). What its `main` has (`ae86e42`): `runtime/build.sh`, `docs/target.md` and
+  the `Unreleased` part of its `CHANGELOG.md`.
+- Studio Web 0.10.0: its `upstream` submodule at the tag `v0.10.0` is the Studio at `v0.10.0`
+  (`5b65e41`), in
   [copper-and-code-studio-web](https://github.com/Copper-And-Code/copper-and-code-studio-web).
-  Its `docs/status.md` records the site as deployed from that tag on 2026-12-19.
+  Its `docs/status.md` records the site as deployed from that tag on 2026-12-24.
   The firmware it offers, MicroPython, the binding, LVGL and the contract are those of the Studio
-  core it runs.
-- MCU boards v0.1.17: MicroPython and the binding, `MPY_REF` and `OPL_SHA` in `scripts/build.sh`
+  core it runs. Its release has no files and its documents name no kit. Its `main` has the same
+  submodule: it is not on 9.6.4.
+- MCU boards v0.1.19: MicroPython and the binding, `MPY_REF` and `OPL_SHA` in `scripts/build.sh`
   and `scripts/build_esp32.sh`; the backported fix, MicroPython's `7a7fac7`, in
   `patches/micropython/0006-gc-realloc-last-used-block.patch` and in the notes of the release v0.1.16;
   LVGL, `docs/target.md`; the contract, `CONTRACT` in `python/display_driver.py`, all in
   [copper-and-code-mcu-boards](https://github.com/Copper-And-Code/copper-and-code-mcu-boards) at
-  `v0.1.17`. What was tried on a board with it is in the status of that repository's README: four
-  of its seven images, not those of the STM32H7_CORE V1.0, the DEV190806042 and the FK743M5-XIH6.
-- Linux boards: MicroPython, the binding and LVGL, `MPY_REF` and `OPL_SHA` in
+  `v0.1.19`. What was tried on a board is in the status of that repository's README and in the
+  notes of the release: nothing was run on a board for v0.1.19 itself; four of its eight images
+  have the code of v0.1.17, which was tried; V13LINK was tried on one board, with an image built
+  from the same sources; the images of the STM32H7_CORE V1.0, the DEV190806042 and the
+  FK743M5-XIH6 were not tried. What its `main` has (`2d30b65`): the same two scripts.
+- Linux boards: MicroPython, the binding and LVGL, `MPY_REF`, `OPL_URL` and `OPL_SHA` in
   `scripts/build_mp135.sh`; the contract, `CONTRACT` in `python/linux/display_driver.py`, in
   [copper-and-code-linux-boards](https://github.com/Copper-And-Code/copper-and-code-linux-boards)
-  at `main` (`43ceac9`). Its only tag, `mp135-v0.1`, predates omnipython-lvgl.
+  at `main` (`5588093`). Its only tag, `mp135-v0.1`, predates omnipython-lvgl.
+- The binding: the release
+  [v9.6.4](https://github.com/PyDevices/omnipython-lvgl/releases/tag/v9.6.4) of
+  PyDevices/omnipython-lvgl is the commit `4e54885`, and its notes name #58 and #60.
+- What was tried with 9.6.4: the texts of the three pull requests linked above and the messages
+  of their commits on `main` (`2d30b65`, `ae86e42`, `5588093`).
 
 ## This repository
 
