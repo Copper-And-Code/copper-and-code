@@ -44,6 +44,7 @@ its day: the numbers of the page and of the repositories are the current ones.
 |---|---|
 | [copper-and-code-mcu-boards](https://github.com/Copper-And-Code/copper-and-code-mcu-boards) | MicroPython + LVGL firmware for ESP32-S3, ESP32-P4, RP2350 and STM32 boards |
 | [copper-and-code-linux-boards](https://github.com/Copper-And-Code/copper-and-code-linux-boards) | The same for Linux boards |
+| [copper-and-code-link](https://github.com/Copper-And-Code/copper-and-code-link) | WiFi and Bluetooth for a board that has neither, through a Raspberry Pi Pico W on a UART. Experimental: tried on one STM32H7_CORE V1.3 with one Pico W |
 | [copper-and-code-studio](https://github.com/Copper-And-Code/copper-and-code-studio) | The visual GUI builder, with simulator and MCP server |
 | [copper-and-code-studio-web](https://github.com/Copper-And-Code/copper-and-code-studio-web) | The GUI builder in the browser |
 | [copper-and-code-enclosures](https://github.com/Copper-And-Code/copper-and-code-enclosures) | Parametric, 3D-printable cases for the boards |
@@ -85,7 +86,9 @@ RP2350-Touch-LCD-4, keep v0.1.15 too. The Studio Web has no kits.
 
 The firmware v0.1.19 came out the day after the Studio 0.10.0, on 2026-12-24, with one more
 image, V13LINK (experimental: the STM32H7_CORE V1.3 with WiFi and Bluetooth through a Raspberry
-Pi Pico W); the code of its other images is that of v0.1.18. For now it is only on
+Pi Pico W, with the modules of the
+[Copper and Code Link](https://github.com/Copper-And-Code/copper-and-code-link) 0.7.0); the code
+of its other images is that of v0.1.18. For now it is only on
 [its release page](https://github.com/Copper-And-Code/copper-and-code-mcu-boards/releases/tag/v0.1.19).
 
 On `main`, after these releases, the binding is PyDevices' release v9.6.4 (`4e54885`), with the

@@ -248,3 +248,29 @@ Decisions about this repository (the landing page), newest last, with the reason
   - copper-and-code-link is public since 2026-12-24 and is not in the table of the projects: the
     owner wants it in a pull request of its own;
   - the description of this repository on GitHub still says "completely open source".
+
+## 2026-12-31: the Copper and Code Link
+
+- **A row in the table of the projects of the README.** copper-and-code-link is public since
+  2026-12-24, with its release 0.7.0 (`fa71e30`, sources only). The row says what its README
+  says: WiFi and Bluetooth for a board that has neither, through a Raspberry Pi Pico W on a UART;
+  experimental, tried on one STM32H7_CORE V1.3 with one Pico W. It is under the two repositories
+  of the boards, because "The same for Linux boards" has to stay under the row it refers to.
+- **One sentence under the boards table of the page, in both languages**, with the same facts and
+  two more: the firmware of the Pico W is built from the sources (the release of the Link has no
+  files, and the notes of the firmware v0.1.19 say that it is not published built), and it is not
+  entirely open source, because its radio stack is under its owners' terms (the "License" section
+  of the Link's README: BTstack and the CYW43 driver only with Raspberry Pi's hardware, the radio
+  chip's own firmware a binary). The headline of the page says "open source", so the sentence that
+  names the Link says this limit too. The words "its owners' terms" open that "License" section
+  (`#license` of the repository's page), which has the table of the parts and their terms.
+- **The sentence under the licences does not change.** It is about the firmware images of the
+  releases: V13LINK is an STM32 image, already covered, and the firmware of the Pico W is in no
+  release.
+- **Small text, not a section and not a row of the table.** The Link is an addition to one board,
+  tried on one pair of boards: the seven rows of the table and "seven boards" stay.
+- **The README names the Link where it names V13LINK**: that image holds the modules of the Link
+  0.7.0 (the notes of the firmware v0.1.19).
+- **"Raspberry Pi Pico W" is written in full**, as the name of the board the firmware runs on. The
+  notice at the foot of the page already says that the project is not affiliated with the makers
+  of the boards and chips.
