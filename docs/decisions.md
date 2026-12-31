@@ -180,3 +180,71 @@ Decisions about this repository (the landing page), newest last, with the reason
   lines and not five.
 - **Not done:** the README of the MCU boards does not say that Espressif's libraries are binaries:
   that is another repository.
+
+## 2026-12-31: the binding is 9.6.4 on `main`, the releases are on our fork of 9.6.3
+
+- **The page no longer says that everything builds the same commit of the binding without saying
+  where.** Read on 2026-12-31: PyDevices released omnipython-lvgl v9.6.4 on 2026-12-28 (`4e54885`);
+  its notes name our #58 and #60, and both merges are ancestors of the tag. The `main` of three
+  repositories builds it, from PyDevices' repository and unchanged: the MCU boards since
+  2026-12-29 (`2d30b65`, `OPL_SHA` in `scripts/build.sh` and `scripts/build_esp32.sh`; the folder
+  `patches/omnipython-lvgl/` is gone), the Studio (`ae86e42`, `runtime/build.sh`) and the Linux
+  boards (`5588093`, `scripts/build_mp135.sh`) since 2026-12-31. The releases are older: the
+  Studio and the Studio Web 0.10.0 (2026-12-23, 2026-12-24) and the firmware v0.1.19 (2026-12-24)
+  have `2e14f26`, our fork of 9.6.3. So the page says both: in the releases the simulator, the
+  desktop programs, the web pages and the MCU boards build one commit; on `main` the Studio, the
+  MCU boards and the Linux boards build a newer one, in no release yet.
+- **The Linux boards are named only with `main`.** They have no release, and their `main` moved to
+  9.6.4: who builds them today has a newer binding than the Studio 0.10.0 has.
+- **The Studio Web is not named with `main`.** Its `main` has the Studio 0.10.0 as a submodule
+  (`5b65e41`), so it is not on 9.6.4.
+- **"The main branch" in the page, `main` in the README.** The page has no style for code.
+- **The table is on the Studio 0.10.0, the Studio Web 0.10.0 and the MCU boards v0.1.19**, read
+  at their tags (`5b65e41`, `d4ceea2`, `0e54038`). The Studio 0.10.0 offers the firmware v0.1.18
+  (`RELEASE` in `device/firmware.py`) and has the profile of the JC1060P470C-I-W-Y. The firmware
+  v0.1.19 adds one image, V13LINK, experimental; its patches of MicroPython are those of v0.1.17.
+  The Linux boards' row has `4e54885`.
+- **What was tried with 9.6.4 is in the README, not in the page**, in the words of the three pull
+  requests (MCU boards #29, Studio #38, Linux boards #6), read again on 2026-12-31 with the
+  messages of their commits. The first version of the paragraph said that a firmware up to
+  v0.1.19 "does not have what 9.6.4 corrects": too wide, since the firmware releases have both our
+  fixes through the fork and the patch. It now names the one correction that the Studio's
+  changelog ties to a firmware built on 9.6.4, `set_style_transition(None)`.
+- **The table tells Install Firmware from the kits.** The Studio 0.10.0 does not give one
+  firmware: Install Firmware downloads v0.1.18 (`RELEASE` in `device/firmware.py`), while the kits
+  in its release keep theirs: v0.1.15 for the ESP32-4848S040, v0.1.16 for the JC1060P470C-I-W-Y
+  (`tools/kits/*.json` at `v0.10.0` and the notes of the release). The two other kits, of the
+  STM32H7_CORE and of the RP2350-Touch-LCD-4, are drafts and have v0.1.15: they are in the
+  paragraph, not in the row. The Studio Web has Install Firmware and no kits: its release has no
+  files, and its README and `docs/status.md` at `v0.10.0` do not name one.
+- **The JC1060P470C-I-W-Y: "in Studio since 0.10.0", and "rev. 3 or later, older chips are not
+  supported".** The changelog of the Studio 0.10.0 has its profile, its firmware in Install
+  Firmware and its kit. The revision: `docs/jc1060p470.md` of the MCU boards says that the image
+  is for ESP32-P4 revision 3 or later (`REV_MIN_300`) and that the boards with an older P4 are not
+  supported; the notes of the Studio 0.10.0 say "revision 3 or later" of its kit too. The owner
+  asked for these words in place of "(rev. 3)", which is how the table of that README has it.
+  They are a small line under "ESP32-P4", 8rem wide at most: without the limit the column grew and
+  the cells of the other columns went on two lines. With it only that row is taller.
+- **Install Firmware: its window was tried on one board.** The page said "the window itself has
+  not been tried on a real board yet" (entry of 2026-12-17). `docs/status.md` of the Studio at
+  `v0.10.0`: on 2026-12-23 the author, from the trial AppImage of 0.10.0, downloaded the firmware
+  v0.1.18 with the window and wrote it to an ESP32-4848S040, and the board works. Not tried, in
+  the same row: esptool on the JC1060P470C-I-W-Y from the window, dfu-util on the STM32 boards,
+  the copy to the RP2350 drive, Restart in Bootloader, Windows. The page says: one board, an
+  ESP32-4848S040, and not the others. It came out while reading the same status page; the owner
+  kept it.
+- **macOS, as an experiment, in "What is not there yet".** The Studio 0.10.0 is built from its
+  sources on a Mac, and there is no package. The words are those of the Studio's README at
+  `v0.10.0` (`README.md`, `README.it.md`): "It passes its tests on GitHub's Macs with Apple's
+  chip, macOS 15 and 27, and nobody has tried it on a real Mac yet." The source is
+  `docs/status.md` at the same tag, the row "macOS, experimental": on GitHub's Macs with Apple's
+  chip, a part of the suite on macOS 15 and 27, 446 passed, none failed, 18 skipped for what is
+  not there; a real Mac is in its column of what was not tried. The sentence before it said
+  "Studio runs on Linux and Windows x86-64 only", which the new one would contradict: it now says
+  that the Studio has packages for those two only.
+- **Seven boards, eight images.** v0.1.19 has eight images for seven boards: V13LINK is the
+  STM32H7_CORE V1.3 with a Pico W. "Seven boards" in the page and in the README stays.
+- **Not done:**
+  - copper-and-code-link is public since 2026-12-24 and is not in the table of the projects: the
+    owner wants it in a pull request of its own;
+  - the description of this repository on GitHub still says "completely open source".
