@@ -248,6 +248,9 @@ Decisions about this repository (the landing page), newest last, with the reason
   - copper-and-code-link is public since 2026-12-24 and is not in the table of the projects: the
     owner wants it in a pull request of its own;
   - the description of this repository on GitHub still says "completely open source".
+- **2026-12-31, later:** the owner changed the description of this repository on GitHub that day,
+  and it no longer contains "completely open source". Read on 2027-01-01, it begins "The landing
+  page of Copper and Code: a modern retrocomputer whose code is open source".
 
 ## 2026-12-31: the Copper and Code Link
 
@@ -307,6 +310,8 @@ Decisions about this repository (the landing page), newest last, with the reason
   and not in the README.
 - **Not the same everywhere yet:** Studio and Studio Web take the text after the release 0.10.2, and
   stm32h7-boards-docs says "uses no information from it" in place of the public documentation.
+- **2027-01-01, later:** the Studio (its pull request #49) and the Studio Web (with its release
+  0.10.2) have the formula since this day. One exception is left: stm32h7-boards-docs, as above.
 
 ## 2027-01-01: the Studio and the Studio Web 0.10.2, and the video of the HA Panel
 
@@ -330,7 +335,9 @@ Decisions about this repository (the landing page), newest last, with the reason
   for the trial, was started by the author on Windows 11 23H2 in a virtual machine on 2027-01-01:
   Studio starts, and so does the example Bricks exported by it. The notes of the release say that
   the published files, built again from the tag, were not run on Windows. The page says both, and
-  keeps that the last package started on a real Windows is that of 0.9.10.
+  keeps that the last package started on a real Windows is that of 0.9.10. The line of "Why it
+  exists" under the two cards said only "has not been started on a real Windows yet": it now says
+  the same as this one, in short, and names the release, so that the next one finds it.
 - **The reserve on Install Firmware stays as it is**: the window was tried on one board, the
   ESP32-4848S040, now also with v0.1.20; the README says what was and was not tried with it.
 - **One more video, HA Panel**, of 2026-12-28, in English and in Italian. The owner chose it among
