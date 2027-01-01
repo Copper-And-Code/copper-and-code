@@ -171,6 +171,15 @@ Decisions about this repository (the landing page), newest last, with the reason
   first line of the README, the start of the description and of `og:description`, and a subtitle
   under the headline, above the lede, in both languages. It is not in the social card: the owner
   asked that the image keep only the headline, so the card is made with the subtitle left out.
+- **2027-01-01: the end of that sentence changes.** The owner's, again: "A visual GUI builder and
+  firmware for low-cost touch boards, written by directing AI agents and checked on real hardware."
+  / "Un GUI builder visuale e il firmware per schede touch economiche, scritti dirigendo agenti AI
+  e verificati sull'hardware vero." "With every claim checked on real hardware" promised too much:
+  the page itself lists things that were not tried, in "What is not there yet" (the published
+  Windows files were not started on Windows, the Home Assistant panel has run for half an hour).
+  It is in the same four places. The description is now 143 characters and `og:description` 187;
+  under 520 px the subtitle takes three lines and not four, in both languages. The social card
+  never had the sentence: made again from this page, it is the same file.
 - **The description is that sentence and "MicroPython and LVGL."**, 157 characters: the owner asked
   for about 160, and "Open source." did not fit with it. `og:description` has more room and keeps
   "MicroPython and LVGL, a simulator and an MCP server. Open source." (201 characters).

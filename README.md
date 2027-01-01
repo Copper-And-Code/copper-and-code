@@ -1,6 +1,6 @@
 # Copper and Code
 
-A visual GUI builder and firmware for low-cost touch boards, written by directing AI agents, with every claim checked on real hardware.
+A visual GUI builder and firmware for low-cost touch boards, written by directing AI agents and checked on real hardware.
 
 The landing page of Copper and Code: a modern retrocomputer, open source. MicroPython
 and LVGL on low-cost touch-screen boards, a visual GUI builder with a simulator, and an MCP server
