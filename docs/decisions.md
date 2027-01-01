@@ -291,3 +291,19 @@ Decisions about this repository (the landing page), newest last, with the reason
   The package of 0.10.1 has far fewer files and has not been started there yet.
 - **To change when they come out:** the Studio Web on 0.10.1, and an Install Firmware that gives
   v0.1.20.
+
+## 2027-01-01: one notice about the author and ST in every repository
+
+- **The notice at the foot of the page and in the README has the words of the other repositories.**
+  The owner chose one text, from that of copper-and-code-mcu-boards: what ST makes here, that the
+  project uses public documentation only, that ST and the other manufacturers do not sponsor or
+  endorse it. From one repository to another, what ST makes changes, and so do the names of the
+  projects it is not affiliated with.
+- **"Uses public documentation only" is the author's own statement**, confirmed on 2027-01-01:
+  nothing internal to ST was used for this page or for the Studio.
+- **Two things stay as they were here:** "a personal project by Nunzio Raciti", without
+  "experimental" and "for makers", and "Opinions are the author's own".
+- **The page names ESPHome, Nabu Casa and Home Assistant too**, as before: HA Panel is in the page
+  and not in the README.
+- **Not the same everywhere yet:** Studio and Studio Web take the text after the release 0.10.2, and
+  stm32h7-boards-docs says "uses no information from it" in place of the public documentation.
