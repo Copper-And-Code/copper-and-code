@@ -307,3 +307,40 @@ Decisions about this repository (the landing page), newest last, with the reason
   and not in the README.
 - **Not the same everywhere yet:** Studio and Studio Web take the text after the release 0.10.2, and
   stm32h7-boards-docs says "uses no information from it" in place of the public documentation.
+
+## 2027-01-01: the Studio and the Studio Web 0.10.2, and the video of the HA Panel
+
+- **The page and the README take the Studio 0.10.2** (`155d82d`, 2027-01-01). Its Install Firmware
+  and its four kits give the firmware v0.1.20, where 0.10.1 gave v0.1.18, and v0.1.15 and v0.1.16
+  in the kits (`RELEASE` in `device/firmware.py`, `firmware` in `tools/kits/<kit>.json`, the
+  changelog). So "One engine" no longer names the firmware that the Studio installs among those on
+  the binding before: it says that the firmware the Studio offers to a board is v0.1.20.
+- **The Studio Web 0.10.2** came out the same day (`4a95c0b`; its `upstream` is the Studio at
+  `v0.10.2`; GitHub records the site as deployed from the tag, and its service worker names
+  `v0.10.2`). There was no Studio Web 0.10.1. Its simulator is on omnipython-lvgl 9.6.4 and its
+  Install Firmware gives v0.1.20 (the notes of its release). So every release is on 9.6.4 now, and
+  the sentences of layer 1 and of "One engine" that kept "the Studio in the browser, 0.10.0" apart
+  are gone: layer 1 says "Studio 0.10.2, on the desktop and in the browser", and "One engine" has
+  the Studio in the browser in its list. The owner asked for one pull request for the two
+  releases.
+- **"Offers", not "installs", for the firmware from the browser.** The notes of the Studio Web say
+  that its Install Firmware has not been tried on a real board. The README says so, next to what
+  was tried from the desktop.
+- **Windows.** The Studio's `docs/status.md` at `v0.10.2` says that the package of 0.10.2, built
+  for the trial, was started by the author on Windows 11 23H2 in a virtual machine on 2027-01-01:
+  Studio starts, and so does the example Bricks exported by it. The notes of the release say that
+  the published files, built again from the tag, were not run on Windows. The page says both, and
+  keeps that the last package started on a real Windows is that of 0.9.10.
+- **The reserve on Install Firmware stays as it is**: the window was tried on one board, the
+  ESP32-4848S040, now also with v0.1.20; the README says what was and was not tried with it.
+- **One more video, HA Panel**, of 2026-12-28, in English and in Italian. The owner chose it among
+  the three published after 19 December; the other two, the connectors of the ESP32-4848S040 and a
+  New Year greeting, are in the playlists only. Its card is the first of the row, the newest
+  first, and the row has three columns above 860 px. The two covers are YouTube's copies of the
+  owner's pictures (1280x720), reduced to 640x360 WebP as the other four: 13.6 and 13.4 KB. The
+  lengths are those YouTube gives in seconds, 825 and 857. The text of the card is from the
+  description of the video.
+- **Two buttons in the HA Panel section, the video on YouTube first** (the owner's choice): "Watch
+  the video on YouTube", which opens the video of each language, then "Watch a one-minute clip",
+  the link that was there as "Watch the video": the scripted replay of 65 seconds on the Studio's
+  site. The label names YouTube, so that a reader knows where the link goes before following it.
