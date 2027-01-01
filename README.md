@@ -179,11 +179,13 @@ this licence.
 
 ## About
 
-Copper and Code is a personal project by Nunzio Raciti. The author works at STMicroelectronics;
-the project is not part of that work, and ST does not sponsor or endorse it. Opinions are the
-author's own.
+Copper and Code is a personal project by Nunzio Raciti. Its author works at
+STMicroelectronics, which makes some of the chips used here; the project is not part of
+that work and uses public documentation only. It is not sponsored or endorsed by ST or
+by any other manufacturer of the boards and chips named here; their names only identify
+the hardware. Opinions are the author's own.
 
-It is not affiliated with or endorsed by MicroPython, LVGL, PyDevices, Velxio or the makers of
-the boards and chips, ST included.
+It is not affiliated with or endorsed by MicroPython, LVGL, PyDevices or Velxio, whose
+names belong to their owners.
 
 Contact: copper.e.code@gmail.com
